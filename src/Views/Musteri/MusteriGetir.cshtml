@@ -1,0 +1,26 @@
+﻿@model MvcStok.Models.Entity.TBLMUSTERİLER
+@{
+    ViewBag.Title = "MusteriGetir";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+@using (Html.BeginForm("Guncelle","Musteri",FormMethod.Post))
+ {
+    <div class="form-group">
+        Müşteri ID:
+        @Html.TextBoxFor(m => m.MUSTERİID, new {@class="form-control"} )
+        <br/>
+        Müşteri Adı:
+        @Html.TextBoxFor(m=>m.MUSTERİAD, new { @class = "form-control" })
+        <br/>
+         Müşteri Soyad:
+        @Html.TextBoxFor(m=>m.MUSTERİSOYAD, new { @class = "form-control" })
+        <br/>
+    </div>
+    <div>
+        <button class="btn btn-warning">Müşteri Güncelle</button>
+    </div>
+
+
+
+ }

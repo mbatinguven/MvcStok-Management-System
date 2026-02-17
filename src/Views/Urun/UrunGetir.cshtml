@@ -1,0 +1,31 @@
+﻿@model MvcStok.Models.Entity.TBLURUNLER
+@{
+    ViewBag.Title = "UrunGetir";
+    Layout = "~/Views/Shared/_MainLayout.cshtml";
+}
+
+<div class="form-group">
+    Kategori  ID:
+    @Html.TextBoxFor(m => m.URUNID, new { @class = "form-control" })
+    <br />
+    Ürün Adı:
+    @Html.TextBoxFor(m => m.URUNAD, new { @class = "form-control" })
+    <br />
+    Ürün Marka:
+    @Html.TextBoxFor(m => m.MARKA, new { @class = "form-control" })
+    Ürün Kategori:
+    @Html.DropDownListFor(m=>m.TBLKATEGORİLER.KATEGORİID,(List<SelectListItem>)ViewBag.dgr, new { @class = "form-control" })
+    @*@Html.TextBoxFor(m => m.URUNKATEGORİ, new { @class = "form-control" })*@
+    Ürün Fiyat:
+    @Html.TextBoxFor(m => m.FİYAT, new { @class = "form-control" })
+    Ürün Stok:
+    @Html.TextBoxFor(m =>m.STOK, new { @class = "form-control" })
+
+
+
+
+    <br />
+</div>
+<div>
+    <button class="btn btn-warning">Ürün Güncelle</button>
+</div>
